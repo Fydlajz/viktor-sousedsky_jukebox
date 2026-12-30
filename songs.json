@@ -92,6 +92,10 @@
     "artist": "Sting"
   },
   {
+    "title": "Everybody hurts",
+    "artist": "R.E.M."
+  },
+  {
     "title": "František",
     "artist": "Buty"
   },
@@ -274,6 +278,10 @@
   {
     "title": "Next to me",
     "artist": "Imagine Dragons"
+  },
+  {
+    "title": "Nonšalantní bonvián",
+    "artist": "Xavier Baumaxa"
   },
   {
     "title": "Ona se smála",
@@ -640,10 +648,6 @@
     "artist": "Sto zvířat"
   },
   {
-    "title": "Nonšalantní bonvián",
-    "artist": "Xavier Baumaxa"
-  },
-  {
     "title": "Nothing else matters",
     "artist": "Metallica"
   },
@@ -790,10 +794,6 @@
   {
     "title": "Crossfire",
     "artist": "Rag´n´Bone Man"
-  },
-  {
-    "title": "Everybody hurts",
-    "artist": "R.E.M."
   },
   {
     "title": "Falling slowly",
